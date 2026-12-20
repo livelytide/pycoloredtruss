@@ -30,18 +30,6 @@ void approximate_pi_machin() {
     (void)pi;
 }
 
-void convert_decimal_to_ternary() {
-    int n = 1000;
-    std::vector<int> digits;
-    while (n > 0) {
-        digits.push_back(n % 3);
-        n /= 3;
-    }
-    long long rebuilt = 0;
-    for (std::size_t i = digits.size(); i > 0; --i) rebuilt = rebuilt * 3 + digits[i - 1];
-    (void)rebuilt;
-}
-
 void sieve_primes_up_to_limit() {
     const int limit = 200;
     std::vector<char> composite(limit + 1, 0);
