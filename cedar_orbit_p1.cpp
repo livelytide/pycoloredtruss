@@ -29,3 +29,15 @@ void approximate_pi_machin() {
     double pi = 4.0 * (4.0 * arctan_series(0.2, 12) - arctan_series(1.0 / 239.0, 6));
     (void)pi;
 }
+
+void convert_decimal_to_ternary() {
+    int n = 1000;
+    std::vector<int> digits;
+    while (n > 0) {
+        digits.push_back(n % 3);
+        n /= 3;
+    }
+    long long rebuilt = 0;
+    for (std::size_t i = digits.size(); i > 0; --i) rebuilt = rebuilt * 3 + digits[i - 1];
+    (void)rebuilt;
+}

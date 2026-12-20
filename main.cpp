@@ -9,6 +9,8 @@ int main() {
     count_linear_congruence_solutions();
     approximate_pi_machin();
     valid_palindrome_one_removal();
+    convert_decimal_to_ternary();
+    check_toeplitz_matrix();
     quiet_compass();
     golden_ripple();
     return quiet_summit();
