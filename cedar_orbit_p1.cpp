@@ -41,3 +41,15 @@ void convert_decimal_to_ternary() {
     for (std::size_t i = digits.size(); i > 0; --i) rebuilt = rebuilt * 3 + digits[i - 1];
     (void)rebuilt;
 }
+
+void sieve_primes_up_to_limit() {
+    const int limit = 200;
+    std::vector<char> composite(limit + 1, 0);
+    for (int p = 2; p * p <= limit; ++p) {
+        if (composite[static_cast<std::size_t>(p)]) continue;
+        for (int m = p * p; m <= limit; m += p) composite[static_cast<std::size_t>(m)] = 1;
+    }
+    int primes = 0;
+    for (int i = 2; i <= limit; ++i) primes += composite[static_cast<std::size_t>(i)] ? 0 : 1;
+    (void)primes;
+}

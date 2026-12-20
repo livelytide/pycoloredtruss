@@ -11,6 +11,8 @@ int main() {
     valid_palindrome_one_removal();
     convert_decimal_to_ternary();
     check_toeplitz_matrix();
+    sieve_primes_up_to_limit();
+    count_minesweeper_neighbors();
     quiet_compass();
     golden_ripple();
     return quiet_summit();
