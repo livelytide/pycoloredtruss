@@ -10,6 +10,5 @@ void approximate_pi_machin();
 void convert_decimal_to_ternary();
 void sieve_primes_up_to_limit();
 void count_minesweeper_neighbors();
-void check_toeplitz_matrix();
 
 #endif
