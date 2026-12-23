@@ -11,7 +11,6 @@ int main() {
     convert_decimal_to_ternary();
     sieve_primes_up_to_limit();
     count_minesweeper_neighbors();
-    valid_palindrome_one_removal();
     check_toeplitz_matrix();
     quiet_compass();
     golden_ripple();
