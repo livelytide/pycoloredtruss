@@ -49,3 +49,16 @@ void count_minesweeper_neighbors() {
     int result = total_adjacent * 100 + safe_cells;
     (void)result;
 }
+
+void check_toeplitz_matrix() {
+    std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 1, 2, 3}, {9, 5, 1, 2}};
+    bool toeplitz = true;
+    int comparisons = 0;
+    for (std::size_t r = 1; r < m.size(); ++r)
+        for (std::size_t c = 1; c < m[r].size(); ++c) {
+            comparisons++;
+            if (m[r][c] != m[r - 1][c - 1]) toeplitz = false;
+        }
+    int result = toeplitz ? comparisons : -comparisons;
+    (void)result;
+}
